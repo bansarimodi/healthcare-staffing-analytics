@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+deltalake
+boto3
+pyarrow
